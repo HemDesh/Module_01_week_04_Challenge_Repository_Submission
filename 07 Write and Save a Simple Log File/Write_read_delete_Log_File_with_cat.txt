@@ -1,0 +1,68 @@
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_read_delete_Log_File_with_cat.py
+
+Type 1 - write new log, 2 - read log OR 3 - delelte log file :
+2
+
+Type 1 - report specific category , 2 - read all log  :
+1
+
+Type category : Work
+
+This is your log as of today....
+[2026-03-31 06:55:26.827250], Cat : Work, Log : This is my first Work log
+[2026-03-31 06:55:39.943867], Cat : Work, Log : This is my second Work Log
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_read_delete_Log_File_with_cat.py
+
+Type 1 - write new log, 2 - read log OR 3 - delelte log file :
+2
+
+Type 1 - report specific category , 2 - read all log  :
+1
+
+Type category : Break
+
+This is your log as of today....
+[2026-03-31 06:55:57.941273], Cat : Break, Log : This is my first Break log
+[2026-03-31 06:56:29.228688], Cat : Break, Log : This is my second Break log
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_read_delete_Log_File_with_cat.py
+
+Type 1 - write new log, 2 - read log OR 3 - delelte log file :
+2
+
+Type 1 - report specific category , 2 - read all log  :
+1
+
+Type category : Note
+
+This is your log as of today....
+[2026-03-31 06:56:50.513485], Cat : Note, Log : This is my first Note log
+[2026-03-31 06:57:00.789145], Cat : Note, Log : This is my second Note log
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_read_delete_Log_File_with_cat.py
+
+Type 1 - write new log, 2 - read log OR 3 - delelte log file :
+2
+
+Type 1 - report specific category , 2 - read all log  :
+2
+
+This is your log as of today....
+[2026-03-31 06:55:26.827250], "Work","This is my first Work log"
+[2026-03-31 06:55:39.943867], "Work","This is my second Work Log"
+[2026-03-31 06:55:57.941273], "Break","This is my first Break log"
+[2026-03-31 06:56:29.228688], "Break","This is my second Break log"
+[2026-03-31 06:56:50.513485], "Note","This is my first Note log"
+[2026-03-31 06:57:00.789145], "Note","This is my second Note log"
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_read_delete_Log_File_with_cat.py
+
+Type 1 - write new log, 2 - read log OR 3 - delelte log file :
+3
+
+log.txt file is deleted ....
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>

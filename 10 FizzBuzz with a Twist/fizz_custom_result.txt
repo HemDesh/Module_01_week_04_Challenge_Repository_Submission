@@ -1,0 +1,122 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\10 FizzBuzz with a Twist>py fizz_custom.py
+Custom fizz buzz game
+
+Enter number : 3
+
+Enter Text : Fizz
+
+Type Y to continue for the next number : y
+
+Enter number : 5
+
+Enter Text : Buzz
+
+Type Y to continue for the next number : y
+
+Enter number : 7
+
+Enter Text : Bang
+
+Type Y to continue for the next number : n
+
+Type the number upto which you want to test the fizzbuzz : 100
+
+1
+2
+Fizz
+4
+Buzz
+6
+Bang
+8
+FizzFizz
+10
+11
+12
+13
+14
+FizzBuzz
+16
+17
+18
+19
+20
+FizzBang
+22
+23
+24
+BuzzBuzz
+26
+FizzFizzFizz
+28
+29
+30
+31
+32
+33
+34
+BuzzBang
+36
+37
+38
+39
+40
+41
+42
+43
+44
+FizzFizzBuzz
+46
+47
+48
+BangBang
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+FizzFizzBang
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+FizzBuzzBuzz
+76
+77
+78
+79
+80
+FizzFizzFizzFizz
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99

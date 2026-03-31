@@ -1,0 +1,30 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_read_delete_Log_File.py
+
+Type 1 - write new log, 2 - read log OR 3 - delelte log file :
+1
+
+Type your log : This is my forth log
+Your log is added to file log.txt
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_read_delete_Log_File.py
+
+Type 1 - write new log, 2 - read log OR 3 - delelte log file :
+2
+
+This is your log as of today....
+[2026-03-31 06:49:18.297087] This is my first log
+[2026-03-31 06:49:25.196409] This is my second log
+[2026-03-31 06:51:00.786920] This is my third log
+[2026-03-31 06:52:35.347849] This is my forth log
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_read_delete_Log_File.py
+
+Type 1 - write new log, 2 - read log OR 3 - delelte log file :
+3
+
+log.txt file is deleted ....
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>
+

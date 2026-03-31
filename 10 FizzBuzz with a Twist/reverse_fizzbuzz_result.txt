@@ -1,0 +1,57 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\10 FizzBuzz with a Twist>py reverse_fizzbuzz.py
+Type only
+Fizz and/or Buzz and/or Bang
+
+Type text to find the corresponding number : Fizz
+
+The answer is 3
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\10 FizzBuzz with a Twist>py reverse_fizzbuzz.py
+Type only
+Fizz and/or Buzz and/or Bang
+
+Type text to find the corresponding number : Buzz
+
+The answer is 5
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\10 FizzBuzz with a Twist>py reverse_fizzbuzz.py
+Type only
+Fizz and/or Buzz and/or Bang
+
+Type text to find the corresponding number : Bang
+
+The answer is 7
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\10 FizzBuzz with a Twist>py reverse_fizzbuzz.py
+Type only
+Fizz and/or Buzz and/or Bang
+
+Type text to find the corresponding number : FizzB
+Please type valid values only
+Type text to find the corresponding number : FizzBuzz
+
+The answer is 15
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\10 FizzBuzz with a Twist>py reverse_fizzbuzz.py
+Type only
+Fizz and/or Buzz and/or Bang
+
+Type text to find the corresponding number : FizzBangBuzz
+
+The answer is 105
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\10 FizzBuzz with a Twist>py reverse_fizzbuzz.py
+Type only
+Fizz and/or Buzz and/or Bang
+
+Type text to find the corresponding number : BangBang
+
+The answer is 49
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\10 FizzBuzz with a Twist>

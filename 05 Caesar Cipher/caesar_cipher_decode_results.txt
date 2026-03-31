@@ -1,0 +1,17 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\05 Caesar Cipher>py caesar_cipher_decode.py
+Enter Caesar Cipher text to decode : def
+Enter how many characters to consider : 3
+
+Your decoded word is : abc
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\05 Caesar Cipher>py caesar_cipher_decode.py
+Enter Caesar Cipher text to decode : zab
+Enter how many characters to consider : 2
+
+Your decoded word is : xyz
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\05 Caesar Cipher>py caesar_cipher_decode.py
+Enter Caesar Cipher text to decode : Mjqqt, Btwqi!
+Enter how many characters to consider : 5
+
+Your decoded word is : Hello, World!

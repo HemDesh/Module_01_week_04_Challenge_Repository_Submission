@@ -1,0 +1,25 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\03 Find Maximum>py 01_find_maximum_extended.py
+
+Enter list of numbers to find the maxmimum number (separate by space)-7 -2 -5
+
+ Maxmimum number is -2 & Its index is 1
+
+While logic  - Maxmimum number is -2 & Its index is 1
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\03 Find Maximum>py 01_find_maximum_extended.py
+
+Enter list of numbers to find the maxmimum number (separate by space)5 2 4 7 3
+
+ Maxmimum number is 7 & Its index is 3
+
+While logic  - Maxmimum number is 7 & Its index is 3
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\03 Find Maximum>py 01_find_maximum_extended.py
+
+Enter list of numbers to find the maxmimum number (separate by space)
+
+-- The list is empty Maxmimum number is 0 & Its index is 0
+
+While logic -- The list is empty - Maxmimum number is 0 & Its index is 0

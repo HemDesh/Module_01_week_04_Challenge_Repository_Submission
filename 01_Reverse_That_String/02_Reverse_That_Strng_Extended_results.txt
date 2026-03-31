@@ -1,0 +1,7 @@
+Enter the text that you want to reverse (ignore some characters like whitespace, ! & ?) Hemant Deshpande!Louisville?KY
+
+1 Revrse That String ignoring some character : YKellivsiuoLednaphseDtnameH
+
+Enter the text separated by , that you want to test...Hemant,Deshpande,Louisville,KY
+
+1 Reverse That String both for list and string : YK,ellivsiuoL,ednaphseD,tnameH

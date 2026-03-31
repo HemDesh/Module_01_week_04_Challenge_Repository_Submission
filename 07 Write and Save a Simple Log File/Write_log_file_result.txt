@@ -1,0 +1,15 @@
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>del log.txt
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_Log_File.py
+Type your log : This is my first log
+Your log is added to file log.txt
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>py Write_Log_File.py
+Type your log : This is my second log
+Your log is added to file log.txt
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\07 Write and Save a Simple Log File>type log.txt
+[2026-03-31 06:49:18.297087] This is my first log
+[2026-03-31 06:49:25.196409] This is my second log
+

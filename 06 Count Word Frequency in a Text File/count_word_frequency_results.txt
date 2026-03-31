@@ -1,0 +1,12 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\06 Count Word Frequency in a Text File>py count_word_frequency.py
+
+Type 1 to read file and count words, 2 to read, count and ignore common words : 1
+
+Here is what we found in test_count_words.txt {'and': 1, 'cat': 1, 'hat': 1, 'the': 2}
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\06 Count Word Frequency in a Text File>py count_word_frequency.py
+
+Type 1 to read file and count words, 2 to read, count and ignore common words : 2
+
+Here is what we found in test_count_words.txt {'cat': 1, 'hat': 1}

@@ -1,0 +1,258 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\08 Calculator>py calculator.py
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 1
+
+Type your Number 1 : 1
+
+Type your Number 2 : 1
+
+
+Addition of 1.0 and 1.0 is 2.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+d
+
+results.txt file does not exit
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 1
+
+Type your Number 1 : 1
+
+Type your Number 2 : 1
+
+
+Addition of 1.0 and 1.0 is 2.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+y
+
+
+Your results are saved in results.txt file!!
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 1
+
+Type your Number 1 : 1
+
+Type your Number 2 : 1
+
+
+Addition of 1.0 and 1.0 is 2.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+d
+
+Here are the past results...
+[2026-03-31 09:18:50.680608] Addition of 1.0 and 1.0 is 2.0
+
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 2
+
+Type your Number 1 : 1
+
+Type your Number 2 : 1
+
+
+Subtraction of 1.0 and 1.0 is 0.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+y
+
+
+Your results are saved in results.txt file!!
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 3
+
+Type your Number 1 : 1
+
+Type your Number 2 : 1
+
+
+Division of 1.0 and 1.0 is 1.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+y
+
+
+Your results are saved in results.txt file!!
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 1
+
+Type your Number 1 : 1
+
+Type your Number 2 : 0
+
+
+Addition of 1.0 and 0.0 is 1.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+n
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 3
+
+Type your Number 1 : 1
+
+Type your Number 2 : 0
+You have selected Division so second number cannot be zero, try again
+Type your Number 2 : 1
+
+
+Division of 1.0 and 1.0 is 1.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+y
+
+
+Your results are saved in results.txt file!!
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 4
+
+Type your Number 1 : 1
+
+Type your Number 2 : 1
+
+
+Multiplication of 1.0 and 1.0 is 1.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+y
+
+
+Your results are saved in results.txt file!!
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 5
+
+Thank you for using the calculator!!
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\08 Calculator>py calculator.py
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 1
+
+Type your Number 1 : 1
+
+Type your Number 2 : 1
+
+
+Addition of 1.0 and 1.0 is 2.0
+
+Do you want to save the result in results.txt file?
+Type
+Y to save result
+N to not to save
+D to display past results
+d
+
+Here are the past results...
+[2026-03-31 09:18:50.680608] Addition of 1.0 and 1.0 is 2.0
+
+[2026-03-31 09:19:09.505933] Subtraction of 1.0 and 1.0 is 0.0
+
+[2026-03-31 09:19:14.938824] Division of 1.0 and 1.0 is 1.0
+
+[2026-03-31 09:19:47.772990] Division of 1.0 and 1.0 is 1.0
+
+[2026-03-31 09:19:55.004794] Multiplication of 1.0 and 1.0 is 1.0
+
+
+1. Addition
+2. Subtraction
+3. Divide
+4. Multiplication
+5. Exit the calculator
+
+Type your option between 1 to 5 only : 5
+
+Thank you for using the calculator!!
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\08 Calculator>

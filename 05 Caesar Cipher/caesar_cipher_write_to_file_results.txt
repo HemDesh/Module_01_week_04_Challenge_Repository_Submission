@@ -1,0 +1,27 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\05 Caesar Cipher>py caesar_cipher_write_to_file.py
+Enter your text to convert to Caesar Cipher : Hemant
+Enter how many characters to consider : 5
+Enter 1 to Create new file (do not overwrite), 2 to Overwrite file, 3 to Append : 1
+
+File caesar_cipher.txt is created and your message is written in the file
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\05 Caesar Cipher>py caesar_cipher_write_to_file.py
+Enter your text to convert to Caesar Cipher : Hemant
+Enter how many characters to consider : 5
+Enter 1 to Create new file (do not overwrite), 2 to Overwrite file, 3 to Append : 1
+
+Can not write in the file caesar_cipher.txt
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\05 Caesar Cipher>py caesar_cipher_write_to_file.py
+Enter your text to convert to Caesar Cipher : Hemant
+Enter how many characters to consider : 5
+Enter 1 to Create new file (do not overwrite), 2 to Overwrite file, 3 to Append : 2
+
+File caesar_cipher.txt is created and your message is written in the file
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\05 Caesar Cipher>py caesar_cipher_write_to_file.py
+Enter your text to convert to Caesar Cipher : Hemant
+Enter how many characters to consider : 5
+Enter 1 to Create new file (do not overwrite), 2 to Overwrite file, 3 to Append : 3
+
+Your message added in the file caesar_cipher.txt is created

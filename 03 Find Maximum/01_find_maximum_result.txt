@@ -1,0 +1,19 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\03 Find Maximum>py 01_find_maximum.py
+
+Enter list of numbers to find the maxmimum number (separate by space)4 9 1 17 2
+
+Maxmimum number is 17
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\03 Find Maximum>py 01_find_maximum.py
+
+Enter list of numbers to find the maxmimum number (separate by space)-5 -9 -2 -12
+
+Maxmimum number is -2
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\03 Find Maximum>py 01_find_maximum.py
+
+Enter list of numbers to find the maxmimum number (separate by space)42
+
+Maxmimum number is 42

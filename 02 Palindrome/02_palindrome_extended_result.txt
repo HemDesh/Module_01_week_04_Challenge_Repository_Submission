@@ -1,0 +1,34 @@
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\02 Palindrome>py 02_palindrome_extended.py
+
+Enter the text to check if it is Palindrome (will check only alphanumeric values) Hemant
+
+After considering only alphanumeric values and comparing original case, the result is
+
+Is the string is palendrome ? No, it's not a palindrome
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\02 Palindrome>py 02_palindrome_extended.py
+
+Enter the text to check if it is Palindrome (will check only alphanumeric values) 123 321
+
+After considering only alphanumeric values and comparing original case, the result is
+
+Is the string is palendrome ? Yes, it's a palindrome!
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\02 Palindrome>py 02_palindrome_extended.py
+
+Enter the text to check if it is Palindrome (will check only alphanumeric values) A man a plan a canal Panama
+
+After considering only alphanumeric values and comparing original case, the result is
+
+Is the string is palendrome ? No, it's not a palindrome
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\02 Palindrome>py 02_palindrome_extended.py
+
+Enter the text to check if it is Palindrome (will check only alphanumeric values) Abc!!!def---f-ed???cb##A
+
+After considering only alphanumeric values and comparing original case, the result is
+
+Is the string is palendrome ? Yes, it's a palindrome!

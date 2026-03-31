@@ -1,0 +1,9 @@
+Enter the text that you want to reverse...Hemant
+
+There are so many ways we can reverse the string
+
+1 Revrse That String using list : tnameH
+
+2 Revrse That String using for loop in reverse range : tnameH
+
+3 Revrse That String using string slicing with -1 : tnameH

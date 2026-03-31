@@ -1,0 +1,20 @@
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\02 Palindrome>py 01_palindrome.py
+
+Enter the text to check if it is Palindrome (will check only alphanumeric values) racecar
+
+Is the string is palendrome ? True
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\02 Palindrome>py 01_palindrome.py
+
+Enter the text to check if it is Palindrome (will check only alphanumeric values) Hello
+
+Is the string is palendrome ? False
+
+
+E:\Python_Projects\CodeYouDataAnalysis\Module_01_week_04\02 Palindrome>py 01_palindrome.py
+
+Enter the text to check if it is Palindrome (will check only alphanumeric values) A man a plan a canal Panama
+
+Is the string is palendrome ? True
